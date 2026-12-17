@@ -1,0 +1,187 @@
+body {
+  background-color: #eef2ff;
+  color: #17213a;
+  font-family: system-ui, sans-serif;
+  font-size: 16px;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+#list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#list li {
+  display: block;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  white-space: normal;
+  margin-bottom: 12px;
+  padding: 8px 12px;
+  border: 1px solid #d9def3;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+#list li button {
+  margin-top: 8px;
+}
+
+h1 {
+  color: #1f3a93;
+  font-size: 28px;
+}
+
+h2 {
+  color: #3157d5;
+}
+
+nav {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #3157d5;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 16px;
+  margin: 12px 0;
+  border: 1px solid #c3cbe6;
+}
+
+ul.card {
+  list-style-position: inside;
+}
+
+#tarot-results {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.tarot-reading-card {
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #c3cbe6;
+  border-radius: 8px;
+  background-color: #f8f9ff;
+  text-align: center;
+}
+
+.tarot-reading-card h3,
+.tarot-reading-card h4 {
+  margin: 8px 0;
+}
+
+.tarot-reading-card img {
+  display: block;
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  margin: 8px auto;
+  border-radius: 6px;
+}
+
+.tarot-reading-card img.is-reversed {
+  transform: rotate(180deg);
+}
+
+.tarot-orientation {
+  font-weight: 600;
+}
+
+.tarot-meaning {
+  line-height: 1.5;
+}
+
+.tarot-note {
+  color: #5a6478;
+  font-size: 14px;
+}
+
+#guestbook-form {
+  max-width: 520px;
+}
+
+#guestbook-form p {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 0;
+}
+
+#guestbook-form label {
+  width: 72px;
+  flex-shrink: 0;
+  text-align: left;
+}
+
+#guestbook-form input,
+#guestbook-form textarea {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+footer {
+  color: #5a6478;
+  text-align: center;
+  font-size: 14px;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+#notice {
+  min-height: 1.5em;
+  margin: 12px 0;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .menu-toggle {
+    display: inline-block;
+  }
+
+  nav {
+    display: none;
+    flex-direction: column;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  #tarot-results {
+    grid-template-columns: 1fr;
+  }
+}
+
+body.dark,
+body.dark .card {
+  background-color: #222222;
+  color: #eeeeee;
+}
+
+body.dark #list li {
+  background-color: #2b2b2b;
+  border-color: #555555;
+}
+
+body.dark .tarot-reading-card {
+  background-color: #2b2b2b;
+  border-color: #555555;
+}
+
+body.dark .tarot-note {
+  color: #cccccc;
+}

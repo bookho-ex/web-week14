@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>my-web</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="nav.js" defer></script>
+    <script src="app.js" defer></script>
+    <script src="weather.js" defer></script>
+    <script src="tarot-data.js" defer></script>
+    <script src="tarot.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>책호의 웹 연습장</h1>
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">☰ 메뉴</button>
+      <nav id="site-nav">
+        <a href="index.html">홈</a>
+        <a href="about.html">내 정보</a>
+        <a href="guestbook.html">방명록</a>
+      </nav>
+    </header>
+    <main>
+      <div class="card" id="greeting">인사말을 준비 중입니다.</div>
+      <div>
+        <button id="hello-button" type="button">인사 바꾸기</button>
+        <button id="dark-button" type="button">다크 모드</button>
+      </div>
+      <div class="card" id="count">클릭 0회</div>
+      <h2>현재 기온</h2>
+      <div class="card">
+        <label for="city">도시 선택</label>
+        <select id="city">
+          <option value="seoul">서울</option>
+          <option value="jeonju">전주</option>
+          <option value="iksan">익산</option>
+        </select>
+        <button id="run-button" type="button">기온 조회</button>
+        <p id="output" aria-live="polite">도시를 선택하고 기온 조회를 눌러 주세요.</p>
+      </div>
+      <section id="tarot-section" aria-labelledby="tarot-heading">
+        <h2 id="tarot-heading">오늘의 타로</h2>
+        <div class="card">
+          <p>78장의 카드 중 오전·오후·저녁의 흐름을 보여주는 세 장을 뽑아 보세요.</p>
+          <button id="tarot-draw-button" type="button">타로 3장 뽑기</button>
+          <p id="tarot-status" aria-live="polite">버튼을 눌러 오늘의 카드를 뽑아 보세요.</p>
+          <div id="tarot-results" class="tarot-results" aria-live="polite"></div>
+          <p class="tarot-note">타로 해석은 가볍게 참고하는 오늘의 이야기입니다.</p>
+        </div>
+      </section>
+      <h2>소개</h2>
+      <img src="images/profile.png" alt="책호의 프로필 그림" width="160">
+      <p class="card">웹프로그래밍을 배우는 <strong>책호</strong>입니다.</p>
+      <p class="card">이 페이지는 수업 시간에 한 주씩 늘려 갑니다.</p>
+      <h2>취미</h2>
+      <ul class="card">
+        <li>사진 찍기</li>
+        <li>보드게임</li>
+        <li>저녁 산책</li>
+      </ul>
+    </main>
+    <footer>
+      <p>수업용 연습 페이지 · 책호</p>
+    </footer>
+  </body>
+</html>

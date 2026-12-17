@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>my-web · 방명록</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="nav.js" defer></script>
+    <script src="guestbook.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>방명록</h1>
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">☰ 메뉴</button>
+      <nav id="site-nav">
+        <a href="index.html">홈</a>
+        <a href="about.html">내 정보</a>
+        <a href="guestbook.html">방명록</a>
+      </nav>
+    </header>
+    <main>
+      <h2>한 줄 남기기</h2>
+      <h3>쓰는 순서</h3>
+      <ol>
+        <li>이름(별칭)을 적는다.</li>
+        <li>메시지를 적는다.</li>
+        <li>남기기 버튼을 누르면 서버에 저장되고 글 번호가 나온다.</li>
+      </ol>
+      <form id="guestbook-form">
+        <p>
+          <label for="name">이름</label>
+          <input id="name" type="text" maxlength="30" autocomplete="off">
+        </p>
+        <p>
+          <label for="message">메시지</label>
+          <textarea id="message" rows="4" maxlength="500"></textarea>
+        </p>
+        <button id="submit-button" type="submit">남기기</button>
+        <button id="cancel-button" type="button" hidden>수정 취소</button>
+      </form>
+      <div id="notice" role="status" aria-live="polite"></div>
+      <h3>남긴 글</h3>
+      <button id="reload-button" type="button">목록 새로 불러오기</button>
+      <ul class="card" id="list"></ul>
+      <div id="empty">글을 불러오는 중입니다.</div>
+      <div id="count">0개</div>
+    </main>
+    <footer>
+      <p>수업용 연습 페이지 · 책호</p>
+    </footer>
+  </body>
+</html>
