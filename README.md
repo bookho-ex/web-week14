@@ -3,7 +3,7 @@
 ## 1. 공개 주소
 
 - GitHub Pages: [https://bookho-ex.github.io/guestbook_final/](https://bookho-ex.github.io/guestbook_final/)
-- 방명록은 localhost에서 실행한다. (Pages 주소에는 `config.json`이 없어 방명록이 동작하지 않는 것이 정상이다.)
+- 방명록은 localhost에서 실행한다.
 
 ## 2. 실행 방법
 
