@@ -2,7 +2,7 @@
 
 ## 1. 공개 주소
 
-- GitHub Pages: [https://bookho-ex.github.io/guestbook_final/](https://bookho-ex.github.io/guestbook_final/)
+- GitHub Pages: [https://bookho-ex.github.io/web-week14/](https://bookho-ex.github.io/web-week14/)
 - 방명록은 localhost에서 실행한다.
 
 ## 2. 실행 방법
